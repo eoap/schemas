@@ -43,7 +43,7 @@ fastapi==0.144.0
     #   -r requirements-ci.in
     #   stac-fastapi-geoparquet
     #   stac-fastapi-types
-filelock==4.2.4
+filelock==4.3.0
     # via cachecontrol
 geojson-pydantic==2.2.0
     # via
@@ -266,7 +266,6 @@ starlette==1.10.0
     #   stac-fastapi-types
 typing-extensions==4.16.0
     # via
-    #   anyio
     #   cwl-utils
     #   cwltool
     #   fastapi
